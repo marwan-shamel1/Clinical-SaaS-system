@@ -1,0 +1,16 @@
+{
+  "name": "clinical-saas-system",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.34.10",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev:api": "pnpm --filter @clinical-saas/backend dev",
+    "dev:web": "pnpm --filter @clinical-saas/frontend dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "db:generate": "pnpm --filter @clinical-saas/backend db:generate",
+    "db:migrate": "pnpm --filter @clinical-saas/backend db:migrate",
+    "db:deploy": "pnpm --filter @clinical-saas/backend db:deploy"
+  }
+}
